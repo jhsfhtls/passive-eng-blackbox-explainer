@@ -18,6 +18,10 @@ dependencies = [
     "uvicorn==0.55.0",
 ]
 
+[project.scripts]
+peb = "peb_explainer.cli:app"
+peb-mcp = "peb_explainer.mcp.server:main"
+
 [project.optional-dependencies]
 dev = [
     "httpx==0.29.0",
